@@ -3,7 +3,8 @@
 > Mete aquí imágenes, videos, PDFs, lo que sea del cliente.
 > **Solo nómbralos bien. Nada más. La IA entiende el nombre.**
 
----
+`hero-fondo.principal.jpg`  
+
 
 ## Cómo nombrar
 

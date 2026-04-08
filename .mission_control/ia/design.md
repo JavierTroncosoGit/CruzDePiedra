@@ -1,60 +1,29 @@
-# Design Tokens
+# Proyecto: Cruz de Piedra — Design System
 
-Si CONTEXTO §4 tiene valores → usar. Si vacío → proponer y confirmar.
+## 1. Estética Visual
+- **Concepto:** Industrial, Robusto, Confiable. Inspirado en maquinaria pesada Caterpillar/Case, pero con un toque corporativo moderno y limpio.
+- **Inspiración:** antoservicios.cl (diseño técnico con grids claras y legibilidad alta).
 
-## Colores
-| Token | Hex | Tailwind |
-|-------|-----|----------|
-| primary | #722F37 | bg-primary |
-| primary-dark | #4A1E24 | bg-primary-dark |
-| secondary | #D4AF37 | bg-secondary |
-| accent | #F5F5DC | bg-accent |
-| bg-primary | #0F0F0F | bg-bg-primary |
-| bg-secondary | #1A1A1A | bg-bg-secondary |
-| text-primary | #FFFFFF | text-text-primary |
-| text-secondary | #A1A1AA | text-text-secondary |
+## 2. Paleta de Colores
+- **Primario (Marca):** `#FACC15` (Amarillo Caterpillar / Construction Yellow). Representa la maquinaria y visibilidad.
+- **Secundario (Fondos/Textos):** `#1C1917` (Stone 900). Aporta solidez y contraste tipo "carbón".
+- **Acento (Acción):** `#EA580C` (Orange 600 / Safety Orange). Para CTAs de "Cotizar" o "Emergencias".
+- **Neutral (Soporte):** `#F1F5F9` (Slate 100) para fondos de secciones claras.
+- **Texto:** `Stone 900` para títulos, `Stone 600` para cuerpo.
 
-## Fuentes
-| Uso | Fuente | CSS var | Tailwind |
-|-----|--------|---------|----------|
-| Títulos | Playfair Display | --font-heading | font-heading |
-| Cuerpo | Inter | --font-body | font-body |
+## 3. Tipografía
+- **Títulos:** `Roboto` (Sans-serif, geométrica, industrial). Weights: 700 (Bold), 900 (Black).
+- **Cuerpo:** `Inter` (Sans-serif, alta legibilidad). Weights: 400 (Regular), 500 (Medium).
 
-## next/font (layout.tsx)
-```typescript
-import { Playfair_Display } from 'next/font/google'
-import { Inter } from 'next/font/google'
-const heading = Playfair_Display({ subsets: ['latin'], variable: '--font-heading' })
-const body = Inter({ subsets: ['latin'], variable: '--font-body' })
-```
+## 4. UI Components (Tokens)
+- **Bordes:** Rounded-md (6px) para un look técnico pero refinado.
+- **Sombras:** Subtle shadows (shadow-sm) para tarjetas de servicios. No exagerar el neumorfismo.
+- **Efectos:** Glassmorphism sutil en el Navbar.
+- **Animaciones (Framer Motion):**
+  - Scroll Reveal de abajo hacia arriba.
+  - Stagger effects en tarjetas de beneficios.
+  - Hover de escala sutil en CTAs.
 
-## globals.css (@theme)
-```css
-@import "tailwindcss";
-@theme {
-  --color-primary: #722F37;
-  --color-primary-dark: #4A1E24;
-  --color-secondary: #D4AF37;
-  --color-accent: #F5F5DC;
-  --color-bg-primary: #0F0F0F;
-  --color-bg-secondary: #1A1A1A;
-  --color-text-primary: #FFFFFF;
-  --color-text-secondary: #A1A1AA;
-  --font-family-heading: var(--font-heading), serif;
-  --font-family-body: var(--font-body), sans-serif;
-  --font-size-hero: clamp(3rem, 2.5rem + 4vw, 5rem);
-  --font-size-display: clamp(2.25rem, 1.6rem + 2.5vw, 3.5rem);
-}
-```
-
-## shadcn/ui variants
-| Componente | Variant | Uso |
-|-----------|---------|-----|
-| Button | default (lg) | CTA primario |
-| Button | outline | CTA secundario |
-| Button | ghost | Nav links |
-| Card | default | Beneficios, testimonios |
-| Accordion | single, collapsible | FAQ |
-| Sheet | side="right" | Menú mobile |
-| Carousel | default | Testimonios, galería |
-| Badge | default | Labels |
+## 5. Iconografía
+- Estilo: Lucide Icons (Solid/Bold) de 2px de grosor.
+- Temas: Construcción, camiones, seguridad, ubicación, tiempo.

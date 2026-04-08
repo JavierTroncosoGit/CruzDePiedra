@@ -1,51 +1,22 @@
-# Brief (auto-generado desde CONTEXTO.md)
+# Proyecto: Cruz de Piedra — Brief
 
-## Cliente
+## 1. Identidad
+- **Cliente:** Cruz de Piedra
+- **Industria:** Arriendo de Maquinaria Pesada y Servicios de Ingeniería (Movimiento de tierras, rescate, encauzamiento).
+- **Esencia:** Solución de logística pesada "todo incluido" (máquina + operador + combustible + traslado) para proyectos sin imprevistos.
 
-- Nombre: [PENDIENTE]
-- Industria: [PENDIENTE]
-- URL actual: [PENDIENTE]
+## 2. Negocio
+- **Problema:** Retrasos en obras por maquinaria inoperante, falta de operadores calificados, logística compleja y sobrecostos ocultos.
+- **Solución:** Entrega de maquinaria 100% operativa con supervisión experta en terreno y costos fijos transparentes.
+- **Diferenciador:** "Llegar donde otros no llegan". Especialistas en condiciones extremas y rescate de maquinaria atrapada.
+- **Promesa:** Blindar tu proyecto contra imprevistos y retrasos.
 
-## Proyecto
+## 3. Audiencia
+- **Perfil:** Constructores, ingenieros, organismos públicos y privados que requieren ejecución rápida y logística resuelta.
+- **Ubicación:** Chile (O'Higgins a Los Lagos).
 
-- Tipo: [PENDIENTE]
-- Objetivo: [PENDIENTE]
-
-## Conversión
-
-- Acción #1: [PENDIENTE]
-- Diferenciador: [PENDIENTE]
-- Oferta/Gancho: [PENDIENTE]
-
-## Público
-
-- Perfil: [PENDIENTE]
-- Dispositivo principal: [PENDIENTE]
-
-## Secciones
-
-- [ ] Hero + CTA
-- [ ] Barra de confianza
-- [ ] Beneficios
-- [ ] Proceso
-- [ ] Testimonios
-- [ ] Galería
-- [ ] Pricing
-- [ ] FAQ
-- [ ] Formulario
-- [ ] CTA final
-- [ ] Footer
-
-## Funcionalidades
-
-- Formulario destino: [PENDIENTE]
-- WhatsApp número: [PENDIENTE]
-- WhatsApp mensaje: [PENDIENTE]
-- Analytics ID: [PENDIENTE]
-- Pixel ID: [PENDIENTE]
-
-## Config
-
-- Animaciones nivel: [1/2/3]
-- Dominio: [PENDIENTE]
-- Tono: [PENDIENTE]
+## 4. Estrategia Digital
+- **Objetivo #1:** Lead Generation (Cotizaciones vía Formulario/WhatsApp).
+- **Acción CTA:** "Cotiza tu equipo hoy".
+- **Canales:** SEO local y tráfico directo desde redes.
+- **Dominio:** inversionscruzdepiedra.cl

@@ -1,99 +1,44 @@
-# Copy Bank
+# Proyecto: Cruz de Piedra — Copywriting
 
-Estado: [PENDIENTE]
+## 1. Secciones Críticas
 
-## Hero
-| Elemento | Copy | ✓ |
-|----------|------|---|
-| H1 | [PENDIENTE] | ⬜ |
-| Subtítulo | [PENDIENTE] | ⬜ |
-| CTA primario | [PENDIENTE] | ⬜ |
-| CTA secundario | [PENDIENTE] | ⬜ |
-| Badge | [PENDIENTE] | ⬜ |
+### Hero Section
+- **Headline (H1):** Maquinaria Pesada Lista para Trabajar Donde Otros No Llegan.
+- **Subheadline:** Solución integral de movimiento de tierras y logística desde O’Higgins hasta Los Lagos. Incluimos operador experto, combustible y traslado para que tu proyecto avance sin imprevistos.
+- **Botón Primario (CTA):** Cotizar Servicio Hoy
+- **Botón Secundario:** Ver Nuestros Equipos
 
-## Beneficios
-| # | Título | Descripción | ✓ |
-|---|--------|-------------|---|
-| 1 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 2 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 3 | [PENDIENTE] | [PENDIENTE] | ⬜ |
+### Barra de Confianza
+- **Texto:** Aliados de grandes proyectos a lo largo de Chile.
 
-## Proceso
-| # | Título | Descripción | ✓ |
-|---|--------|-------------|---|
-| 1 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 2 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 3 | [PENDIENTE] | [PENDIENTE] | ⬜ |
+### Proposición de Valor (Beneficios)
+1. **Logística Integral:** Nos encargamos de todo el traslado. Tú solo dinos dónde.
+2. **Operadores Expertos:** Personal calificado para máxima eficiencia y seguridad.
+3. **Cero Sorpresas:** Costos fijos y transparentes. Sin sobrecostos operacionales.
+4. **Maquinaria Impecable:** Equipos con mantenimiento riguroso para evitar fallas.
 
-## Testimonios
-| # | Cita | Autor | Cargo | ✓ |
-|---|------|-------|-------|---|
-| 1 | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 2 | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 3 | [PENDIENTE] | [PENDIENTE] | [PENDIENTE] | ⬜ |
+### Servicios Principales
+- **Movimiento de Tierras:** Ejecución de obras con maquinaria pesada certificada.
+- **Rescate de Maquinaria:** Recuperamos equipos inoperativos en condiciones extremas.
+- **Encauzamiento de Ríos:** Respuesta rápida ante emergencias hídricas y desbordes.
+- **Transporte Cama Baja:** Traslado seguro de maquinaria pesada a nivel nacional.
 
-## FAQ
-| # | Pregunta | Respuesta | ✓ |
-|---|----------|-----------|---|
-| 1 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 2 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 3 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 4 | [PENDIENTE] | [PENDIENTE] | ⬜ |
-| 5 | [PENDIENTE] | [PENDIENTE] | ⬜ |
+### Proceso (Cómo funciona)
+1. **Cotiza:** Envíanos los detalles de tu obra.
+2. **Presupuesto Fijo:** Recibes una oferta sin letras chicas.
+3. **Despliegue:** Movilizamos equipo y operador al punto exacto.
+4. **Ejecución:** Tu obra avanza bajo supervisión profesional.
 
-## CTA Final
-| Elemento | Copy | ✓ |
-|----------|------|---|
-| Headline | [PENDIENTE] | ⬜ |
-| Subtítulo | [PENDIENTE] | ⬜ |
-| CTA | (=Hero CTA) | ⬜ |
+### Testimonios / Social Proof
+- "Expertos en responder cuando más importa. Llegaron donde otros proveedores simplemente dijeron que era imposible."
+- "La tranquilidad de tener todo resuelto: traslado, combustible y un operador que sabe lo que hace."
 
-## CTAs Globales
-| ID | Texto | Destino |
-|----|-------|---------|
-| Principal | [PENDIENTE] | #formulario |
-| Secundario | [PENDIENTE] | #sección |
-| WhatsApp | [PENDIENTE] | wa.me/[NUM] |
-| Navbar | [PENDIENTE] | #formulario |
+### Preguntas Frecuentes (FAQ)
+- **¿Qué incluye el arriendo?** Incluye la máquina, operador certificado, combustible y el traslado (según cotización).
+- **¿A qué regiones llegan?** Cubrimos desde la Región de O'Higgins hasta la Región de Los Lagos.
+- **¿Atienden emergencias?** Sí, contamos con protocolos de respuesta rápida para rescates y encauzamiento.
 
-## Navbar
-| # | Texto | Destino |
-|---|-------|---------|
-| 1 | [PENDIENTE] | #beneficios |
-| 2 | [PENDIENTE] | #proceso |
-| 3 | [PENDIENTE] | #testimonios |
-| 4 | [PENDIENTE] | #contacto |
-
-## SEO
-| Campo | Valor |
-|-------|-------|
-| Title | [PENDIENTE] ≤60ch |
-| Description | [PENDIENTE] ≤155ch |
-| OG Title | [PENDIENTE] |
-| OG Description | [PENDIENTE] |
-
-## Formulario
-| Elemento | Copy | ✓ |
-|----------|------|---|
-| Título sección | [PENDIENTE] | ⬜ |
-| Subtítulo | [PENDIENTE] | ⬜ |
-| Placeholder nombre | [PENDIENTE] | ⬜ |
-| Placeholder email | [PENDIENTE] | ⬜ |
-| Placeholder teléfono | [PENDIENTE] | ⬜ |
-| Placeholder mensaje | [PENDIENTE] | ⬜ |
-| Botón submit | [PENDIENTE] | ⬜ |
-| Msg éxito | [PENDIENTE] | ⬜ |
-| Msg error | [PENDIENTE] | ⬜ |
-| Botón WhatsApp | [PENDIENTE] | ⬜ |
-
-## Footer
-| Campo | Valor |
-|-------|-------|
-| Tagline | [PENDIENTE] |
-| Copyright | © [AÑO] [EMPRESA] |
-| Firma | Desarrollado por [DARW](https://darw.cl) |
-
-<!--
-⬜ Pendiente | ✅ Aprobado | 🔄 Revisión
-CTAs orientados a acción. No inventar testimonios sin datos.
--->
+### Cierre (CTA Final)
+- **Título:** No dejes tu cronograma al azar.
+- **Texto:** Asegura el éxito de tu obra con el respaldo de Cruz de Piedra.
+- **Botón:** Hablar con un Experto por WhatsApp

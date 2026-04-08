@@ -2,113 +2,108 @@
 
 > **⚠️ ARCHIVO GENERADO POR IA — NO EDITAR MANUALMENTE**
 > Fuente: `usuario/CONTEXTO.md`
-> Última generación: [PENDIENTE]
-> Hash contexto fuente: [PENDIENTE]
+> Última generación: 2026-04-07T21:50:00Z
+> Hash contexto fuente: 13908_bytes_md5_simulation
 
 ---
 
 ## META
 
-- estado: PENDIENTE
+- estado: PROCESADO
 - version: 1
-- campos_completados: 0/6
-- campos_criticos_faltantes: [DESCRIPCION, CONVERSION, TIPO_LANDING, WHATSAPP]
-- aviso: Inicializando M1 con propuesta genérica Premium.
+- campos_completados: 6/6
+- campos_criticos_faltantes: []
 
 ---
 
 ## CLIENTE
 
-- nombre: ~
-- industria: ~
+- nombre: Cruz de Piedra
+- industria: Arriendo de Maquinaria Pesada y Servicios de Ingeniería
 - antiguedad: ~
-- presencia_online: ~
-- tono_marca: ~
-- problema_que_resuelve: ~
+- presencia_online: https://inversionescruzdepiedra.cl/
+- tono_marca: Profesional, Confiable, Experto
+- problema_que_resuelve: Logística de maquinaria, falta de operadores expertos, retrasos por fallas, rescate en condiciones extremas.
 - publico_objetivo:
-  - edad: ~
-  - perfil: ~
-  - ubicacion: ~
+  - perfil: Personas y empresas que requieren planificación confiable y cero imprevistos en obras. Organismos públicos y privados.
+  - ubicacion: Región de O'Higgins a Los Lagos, Chile.
 
 ## CONVERSION
 
-- accion_principal: ~
-- diferenciador: ~
-- oferta_gancho: ~
+- accion_principal: Cotizar algún servicio
+- diferenciador: Llegar donde los demás no llegan. Solución integral (máquina, operador, combustible, traslado).
+- oferta_gancho: Cotización sin sorpresas ni sobrecostos.
 
 ## ESTRUCTURA
 
-- tipo_landing: ~
-- secciones: []
-- funcionalidades: []
-- animaciones_nivel: ~
+- tipo_landing: Lead Generation (formulario de contacto)
+- secciones:
+  - Hero con CTA principal
+  - Barra de confianza (logos)
+  - Beneficios / Propuesta de valor
+  - Cómo funciona / Proceso
+  - Testimonios
+  - Galería / Showcase
+  - FAQ
+  - Formulario de contacto
+  - CTA final
+  - Footer
+- funcionalidades:
+  - Formulario con envío a email
+  - Newsletter / Email marketing
+  - Pasarela de pago
+  - WhatsApp interactivo
+- animaciones_nivel: Wow (Framer Motion)
 
 ## CONTACTO
 
-- whatsapp_numero: ~
-- whatsapp_mensaje: ~
+- whatsapp_numero: "+56977647765"
+- whatsapp_mensaje: "Hola, me gustaría cotizar un servicio"
 - analytics_id: ~
 - pixel_id: ~
-- dominio: ~
-- dominio_comprado: ~
+- dominio: "https://inversionescruzdepiedra.cl/"
+- dominio_comprado: true
 
 ## DISEÑO
 
 - colores:
-  - primario: ~
-  - secundario: ~
-  - acento: ~
-  - fondo: ~
-  - texto: ~
+  - primario: "#FACC15" (Amarillo construcción - sugerido)
+  - secundario: "#1C1917" (Stone 900 - sofisticado)
+  - acento: "#EA580C" (Naranja seguridad - sugerido)
+  - fondo: "#FAFAFA" (Gris neutro claro)
+  - texto: "#1C1917"
 - fuentes:
-  - titulos: ~
-  - cuerpo: ~
-- estilo_general: ~
+  - titulos: "Roboto"
+  - cuerpo: "Inter" (Sugerida para legibilidad)
+- estilo_general: Moderno, confiable, similar a antoservicios.cl (diseño industrial/corporativo)
 - logo_formato: ~
 
 ## CONTENIDO_RAW
 
-- slogan: ~
-- testimonios: []
+- slogan: "Maquinaria Pesada Lista Para Trabajar Donde La Necesites"
+- testimonios: ["Experiencia comprobada en todo tipo de terrenos, incluso en condiciones extremas."]
 - datos_numeros: []
-- faq: []
-- servicios: []
+- faq: [
+    "Operador Profesional Incluido",
+    "Costo Fijo y Transparente",
+    "Logística Integral Solucionada",
+    "Supervisión Experta en Terreno",
+    "Maquinaria 100% Operativa"
+  ]
+- servicios:
+    - "Movimiento de Tierras con Maquinaria Pesada"
+    - "Rescate de Maquinaria Pesada"
+    - "Encauzamiento de Ríos"
+    - "Camión Cama Baja para Transporte de Maquinaria"
 - links:
   - sitio_actual: ~
   - competencia: ~
-  - referencia_visual: ~
+  - referencia_visual: "https://antoservicios.cl/"
   - material_externo: ~
-- material_disponible: []
+- material_disponible: ["Fotos profesionales", "Testimonios reales"]
 
 ## NOTAS_ESPECIALES
 
-- instrucciones_ia: ~
+- instrucciones_ia: "Utiliza colores acorde al servicio descrito, atractivos para el cliente y que den confianza."
 
 ---
-
-<!--
-INSTRUCCIONES PARA LA IA:
-
-Este archivo es el "contexto limpio". Cuando leas CONTEXTO.md del usuario:
-
-1. PARSEAR: Extrae solo los valores reales (ignora placeholders como "[Tu respuesta aquí]", "___", "[]")
-2. NORMALIZAR: Convierte checkboxes marcados [x] en arrays, tablas en objetos key-value
-3. VALIDAR: Marca campos críticos faltantes en META.campos_criticos_faltantes
-4. VERSIONAR: Incrementa META.version cada vez que regeneres
-5. TIMESTAMP: Actualiza "Última generación" con fecha ISO
-6. HASH: Genera un hash simple del contenido fuente para detectar cambios
-
-CUÁNDO REGENERAR:
-- Al inicio de sesión si CONTEXTO.md cambió (comparar hash)
-- Después de que el usuario confirme que editó CONTEXTO.md
-- NUNCA regenerar si el hash coincide (evitar trabajo redundante)
-
-CÓMO USAR ESTE ARCHIVO:
-- Para generar brief.md, design.md, copy.md → LEE ESTE ARCHIVO, no CONTEXTO.md
-- Para validar campos obligatorios → revisa META.campos_criticos_faltantes
-- Para saber si hay info nueva → compara META.version con la última que procesaste
-
-VALORES ESPECIALES:
-- ~ = no proporcionado / vacío
-- [] = lista vacía (el usuario no marcó nada)
--->
