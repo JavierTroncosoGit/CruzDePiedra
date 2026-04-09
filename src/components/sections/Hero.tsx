@@ -14,12 +14,12 @@ const benefits = [
 
 export default function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center pt-20 overflow-hidden bg-background">
+    <section className="relative min-h-screen flex items-center pt-16 overflow-hidden bg-background">
       {/* Background patterns */}
       <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-3xl -z-10" />
       <div className="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-accent/10 rounded-full blur-3xl -z-10" />
 
-      <div className="max-w-[1200px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-[1200px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 items-center">
         {/* Text Content */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
@@ -57,13 +57,13 @@ export default function Hero() {
 
           <div className="flex flex-col sm:flex-row gap-5 pt-6">
             <Link href="#contacto" className="w-full sm:w-auto">
-              <Button size="lg" className="h-16 md:h-20 px-10 text-xl font-black uppercase tracking-widest bg-stone-900 text-primary hover:bg-black gap-3 shadow-2xl shadow-primary/5 transition-all hover:scale-105 active:scale-95 w-full group">
+              <Button size="lg" className="h-12 md:h-14 px-8 text-base md:text-lg font-black uppercase tracking-widest bg-primary text-white hover:bg-primary/90 gap-3 shadow-2xl shadow-primary/5 transition-all hover:scale-105 active:scale-95 w-full group">
                 Cotizar Hoy
                 <ArrowRight size={24} className="group-hover:translate-x-1 transition-transform" />
               </Button>
             </Link>
             <Link href="#servicios" className="w-full sm:w-auto">
-              <Button size="lg" variant="outline" className="h-16 md:h-20 px-10 text-xl font-black uppercase tracking-widest border-2 border-stone-200 text-stone-900 hover:bg-white hover:border-primary hover:text-primary transition-all w-full shadow-xl hover:scale-105 active:scale-95">
+              <Button size="lg" variant="outline" className="h-12 md:h-14 px-8 text-base md:text-lg font-black uppercase tracking-widest border-2 border-stone-200 text-stone-900 hover:bg-white hover:border-primary hover:text-primary transition-all w-full shadow-xl hover:scale-105 active:scale-95">
                 Ver Catálogo
               </Button>
             </Link>

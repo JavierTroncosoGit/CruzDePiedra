@@ -54,7 +54,7 @@ export default function Process() {
               className="relative z-10 space-y-6"
             >
               <div className="flex flex-col items-center">
-                <div className="w-24 h-24 rounded-full bg-stone-800 border-4 border-primary flex items-center justify-center text-4xl font-black font-roboto text-primary mb-6 group-hover:bg-primary group-hover:text-stone-900 transition-all">
+                <div className="w-24 h-24 rounded-full bg-stone-800 border-4 border-primary flex items-center justify-center text-4xl font-black font-roboto text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
                   {item.step}
                 </div>
                 <div className="text-center">

@@ -6,6 +6,7 @@ import Gallery from "@/components/sections/Gallery";
 import FAQ from "@/components/sections/FAQ";
 import ContactForm from "@/components/sections/ContactForm";
 import CTASection from "@/components/sections/CTASection";
+import LogoMarquee from "@/components/sections/LogoMarquee";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <LogoMarquee />
         <Benefits />
         <Process />
         <Gallery />

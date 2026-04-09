@@ -2,7 +2,8 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Hammer, Menu, X } from "lucide-react";
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import { motion, AnimatePresence } from "framer-motion";
@@ -35,11 +36,15 @@ export default function Navbar() {
     >
       <div className="max-w-[1200px] mx-auto px-4 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 group">
-          <Hammer className={`w-8 h-8 transition-colors ${isScrolled ? "text-primary" : "text-primary"}`} />
-          <span className="text-xl md:text-2xl font-black font-roboto uppercase tracking-tighter leading-none">
-            Cruz de <span className="text-primary">Piedra</span>
-          </span>
+        <Link href="/" className="flex items-center group">
+          <Image
+            src="/images/cruz-de-piedra-logo.webp"
+            alt="Cruz de Piedra"
+            width={180}
+            height={40}
+            className="h-8 md:h-10 w-auto object-contain"
+            priority
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -54,7 +59,7 @@ export default function Navbar() {
             </Link>
           ))}
           <Link href="#contacto">
-            <Button size="sm" className="font-bold uppercase tracking-widest px-6 bg-primary text-secondary hover:bg-primary/90">
+            <Button size="sm" className="font-bold uppercase tracking-widest px-6 bg-primary text-white hover:bg-primary/90">
               Cotizar
             </Button>
           </Link>
@@ -81,7 +86,7 @@ export default function Navbar() {
                   </Link>
                 ))}
                 <Link href="#contacto">
-                  <Button className="w-full font-bold uppercase tracking-widest bg-primary text-secondary">
+                  <Button className="w-full font-bold uppercase tracking-widest bg-primary text-white">
                     Cotizar Ahora
                   </Button>
                 </Link>

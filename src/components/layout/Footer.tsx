@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Hammer, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -10,14 +10,14 @@ export default function Footer() {
         {/* Brand */}
         <div className="space-y-4">
           <div className="flex items-center gap-2">
-            <Hammer className="text-primary w-8 h-8" />
+
             <span className="text-2xl font-black font-roboto uppercase tracking-tighter">
               Cruz de <span className="text-primary">Piedra</span>
             </span>
           </div>
           <p className="text-stone-400 text-sm leading-relaxed">
-            Expertos en soluciones integrales para movimiento de tierras, 
-            rescate de maquinaria y encauzamiento de ríos. 
+            Expertos en soluciones integrales para movimiento de tierras,
+            rescate de maquinaria y encauzamiento de ríos.
             Llegamos donde otros no llegan.
           </p>
         </div>
@@ -67,7 +67,7 @@ export default function Footer() {
       <div className="max-w-[1200px] mx-auto px-4 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-stone-500 text-xs text-center md:text-left">
         <p>&copy; {currentYear} Inversiones Cruz de Piedra SpA. Todos los derechos reservados.</p>
         <p className="flex items-center">
-          Arquitectura y Desarrollo Digital: 
+          Arquitectura y Desarrollo Digital:
           <a href="https://darw.cl" target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary transition-colors font-bold ml-1">DARW</a>
         </p>
       </div>

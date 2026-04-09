@@ -154,7 +154,7 @@ export default function ContactForm() {
 
                 <Button
                   type="submit"
-                  className="w-full h-14 bg-stone-900 hover:bg-black text-primary font-black uppercase tracking-[0.2em] text-base md:text-lg gap-2 transition-all active:scale-[0.98]"
+                  className="w-full h-14 bg-primary hover:bg-primary/90 text-white font-black uppercase tracking-[0.2em] text-base md:text-lg gap-2 transition-all active:scale-[0.98]"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? (

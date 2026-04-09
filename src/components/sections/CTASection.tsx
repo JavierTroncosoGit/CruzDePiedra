@@ -51,7 +51,7 @@ export default function CTASection() {
             className="flex flex-col sm:flex-row justify-center gap-6 pt-6"
           >
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
-              <Button size="lg" className="h-20 px-10 text-xl font-black uppercase tracking-widest bg-primary text-secondary hover:bg-primary/90 gap-3 w-full sm:w-auto shadow-2xl shadow-primary/20 transition-all hover:scale-105 active:scale-95">
+              <Button size="lg" className="h-20 px-10 text-xl font-black uppercase tracking-widest bg-primary text-white hover:bg-primary/90 gap-3 w-full sm:w-auto shadow-2xl shadow-primary/20 transition-all hover:scale-105 active:scale-95">
                 <MessageCircle size={32} />
                 Hablar con un Experto
               </Button>
