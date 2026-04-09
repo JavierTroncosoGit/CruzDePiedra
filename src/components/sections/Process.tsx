@@ -28,7 +28,7 @@ const steps = [
 export default function Process() {
   return (
     <section id="proceso" className="py-24 bg-secondary text-white overflow-hidden">
-      <div className="container mx-auto px-4">
+      <div className="max-w-[1200px] mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-sm font-black uppercase tracking-[0.3em] text-primary">Flujo de Trabajo</h2>
           <h3 className="text-4xl md:text-5xl font-black font-roboto uppercase tracking-tighter leading-none mb-6">

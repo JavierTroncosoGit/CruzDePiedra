@@ -27,13 +27,13 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
+      className={`fixed top-0 left-0 w-full z-40 transition-all duration-300 ${
         isScrolled 
           ? "bg-white/80 dark:bg-stone-900/80 backdrop-blur-md shadow-md py-3" 
           : "bg-transparent py-5"
       }`}
     >
-      <div className="container mx-auto px-4 flex items-center justify-between">
+      <div className="max-w-[1200px] mx-auto px-4 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
           <Hammer className={`w-8 h-8 transition-colors ${isScrolled ? "text-primary" : "text-primary"}`} />
@@ -53,9 +53,11 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <Button size="sm" className="font-bold uppercase tracking-widest px-6 bg-primary text-secondary hover:bg-primary/90">
-            Cotizar
-          </Button>
+          <Link href="#contacto">
+            <Button size="sm" className="font-bold uppercase tracking-widest px-6 bg-primary text-secondary hover:bg-primary/90">
+              Cotizar
+            </Button>
+          </Link>
         </nav>
 
         {/* Mobile Nav */}
@@ -68,7 +70,7 @@ export default function Navbar() {
             </SheetTrigger>
             <SheetContent side="right" className="bg-secondary text-white border-white/10">
               <SheetTitle className="text-white sr-only">Menú de Navegación</SheetTitle>
-              <div className="flex flex-col gap-8 mt-12">
+              <div className="flex flex-col gap-8 mt-12 px-10">
                 {navLinks.map((link) => (
                   <Link
                     key={link.name}
@@ -78,9 +80,11 @@ export default function Navbar() {
                     {link.name}
                   </Link>
                 ))}
-                <Button className="w-full font-bold uppercase tracking-widest bg-primary text-secondary">
-                  Cotizar Ahora
-                </Button>
+                <Link href="#contacto">
+                  <Button className="w-full font-bold uppercase tracking-widest bg-primary text-secondary">
+                    Cotizar Ahora
+                  </Button>
+                </Link>
               </div>
             </SheetContent>
           </Sheet>

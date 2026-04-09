@@ -28,6 +28,7 @@
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) * 1.4);
+  --container-6xl: 1200px;
 }
 
 :root {
@@ -93,6 +94,11 @@
   html {
     scroll-behavior: smooth;
     overflow-x: hidden;
+    scrollbar-width: none; /* Firefox */
+  }
+  
+  html::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
   }
   
   body {
@@ -100,5 +106,6 @@
     font-feature-settings: "ss01", "ss02", "cv01", "cv02";
     overflow-x: hidden;
     width: 100%;
+    -ms-overflow-style: none; /* IE and Edge */
   }
 }

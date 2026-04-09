@@ -6,7 +6,7 @@ export default function Footer() {
 
   return (
     <footer className="bg-secondary text-white pt-16 pb-8 border-t border-white/10">
-      <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+      <div className="max-w-[1200px] mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
         {/* Brand */}
         <div className="space-y-4">
           <div className="flex items-center gap-2">
@@ -64,11 +64,11 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="container mx-auto px-4 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-stone-500 text-xs text-center md:text-left">
+      <div className="max-w-[1200px] mx-auto px-4 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-stone-500 text-xs text-center md:text-left">
         <p>&copy; {currentYear} Inversiones Cruz de Piedra SpA. Todos los derechos reservados.</p>
-        <p className="flex items-center gap-1">
-          Hecho con <span className="text-red-500">❤️</span> por 
-          <a href="https://darw.cl" target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary transition-colors font-bold">DARW</a>
+        <p className="flex items-center">
+          Arquitectura y Desarrollo Digital: 
+          <a href="https://darw.cl" target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary transition-colors font-bold ml-1">DARW</a>
         </p>
       </div>
     </footer>

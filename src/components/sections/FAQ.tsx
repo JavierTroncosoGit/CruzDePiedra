@@ -30,7 +30,7 @@ const faqs = [
 export default function FAQ() {
   return (
     <section id="faq" className="py-12 md:py-24 bg-white">
-      <div className="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16 items-start">
+      <div className="max-w-[1200px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 md:gap-16 items-start">
         <motion.div 
           initial={{ opacity: 0, x: -30 }}
           whileInView={{ opacity: 1, x: 0 }}

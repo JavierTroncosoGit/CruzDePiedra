@@ -77,12 +77,14 @@ export default function RootLayout({
 
   return (
     <html lang="es" className={`${roboto.variable} ${inter.variable}`}>
-      <body className="antialiased selection:bg-primary/30">
+      <body className="antialiased selection:bg-primary/30 bg-stone-100">
         <SmoothScroll>
-          <main className="min-h-screen">
-            {children}
-          </main>
-          <Footer />
+          <div className="relative min-h-screen">
+            <main className="min-h-screen">
+              {children}
+            </main>
+            <Footer />
+          </div>
         </SmoothScroll>
         <WhatsAppButton />
         <Toaster />

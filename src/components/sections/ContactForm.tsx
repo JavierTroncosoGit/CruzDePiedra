@@ -5,13 +5,13 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
 import { toast } from "sonner";
-import { 
-  Form, 
-  FormControl, 
-  FormField, 
-  FormItem, 
-  FormLabel, 
-  FormMessage 
+import {
+  Form,
+  FormControl,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -55,15 +55,15 @@ export default function ContactForm() {
 
   return (
     <section id="contacto" className="py-12 md:py-24 bg-stone-50">
-      <div className="container mx-auto px-4 max-w-4xl">
-        <div className="bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row border border-stone-200">
+      <div className="max-w-[1200px] mx-auto px-4">
+        <div className="max-w-4xl mx-auto bg-white rounded-2xl md:rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row border border-stone-200">
           {/* Info Side */}
           <div className="md:w-1/3 bg-secondary p-8 md:p-10 text-white space-y-6 md:space-y-8 flex flex-col justify-center text-center md:text-left">
             <h3 className="text-2xl md:text-3xl font-black font-roboto uppercase tracking-tighter leading-none">
               ¿Listo para <br /> <span className="text-primary">Empezar?</span>
             </h3>
             <p className="text-stone-400 text-xs md:text-sm font-inter">
-              Completa el formulario y uno de nuestros expertos se pondrá en contacto para una asesoría técnica sin costo.
+              Completa el formulario y uno de nuestros expertos se pondrá en contacto para una asesoría técnica.
             </p>
             <div className="space-y-4 pt-2 md:pt-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 text-primary border border-primary/20 rounded-full text-[10px] font-bold uppercase tracking-widest mx-auto md:mx-0">
@@ -141,10 +141,10 @@ export default function ContactForm() {
                     <FormItem>
                       <FormLabel className="font-bold text-[10px] md:text-xs uppercase tracking-widest text-stone-500">Detalles del Proyecto</FormLabel>
                       <FormControl>
-                        <Textarea 
-                          placeholder="Cuéntanos brevemente sobre tu obra y los plazos estimativos." 
-                          className="bg-stone-50 border-stone-200 focus:border-primary min-h-[100px] md:min-h-[120px]" 
-                          {...field} 
+                        <Textarea
+                          placeholder="Cuéntanos brevemente sobre tu obra y los plazos estimativos."
+                          className="bg-stone-50 border-stone-200 focus:border-primary min-h-[100px] md:min-h-[120px]"
+                          {...field}
                         />
                       </FormControl>
                       <FormMessage />
@@ -152,8 +152,8 @@ export default function ContactForm() {
                   )}
                 />
 
-                <Button 
-                  type="submit" 
+                <Button
+                  type="submit"
                   className="w-full h-14 bg-stone-900 hover:bg-black text-primary font-black uppercase tracking-[0.2em] text-base md:text-lg gap-2 transition-all active:scale-[0.98]"
                   disabled={isSubmitting}
                 >
@@ -161,7 +161,7 @@ export default function ContactForm() {
                     <Loader2 className="animate-spin w-6 h-6" />
                   ) : (
                     <>
-                      Enviar Cotización <Send size={20} />
+                      Solicitar Cotización <Send size={20} />
                     </>
                   )}
                 </Button>

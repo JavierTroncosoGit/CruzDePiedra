@@ -16,7 +16,7 @@ export default function CTASection() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[200%] h-[200%] rotate-12 border-[40px] border-primary border-dashed rounded-full" />
       </div>
 
-      <div className="container mx-auto px-4 relative z-10">
+      <div className="max-w-[1200px] mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center space-y-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -27,7 +27,7 @@ export default function CTASection() {
           >
             <h2 className="text-sm font-black uppercase tracking-[0.4em] text-primary">Cierre de Éxito</h2>
             <h3 className="text-5xl md:text-7xl font-black font-roboto uppercase tracking-tighter text-white leading-[0.85]">
-              No dejes tu <br /> <span className="text-primary text-stroke text-stone-900 leading-none">Cronograma</span> al azar.
+              No dejes tu <br /> <span className="text-primary leading-none">Cronograma</span> al azar.
             </h3>
           </motion.div>
 
@@ -57,7 +57,7 @@ export default function CTASection() {
               </Button>
             </a>
             <a href="#contacto" className="w-full sm:w-auto">
-              <Button size="lg" variant="outline" className="h-20 px-10 text-xl font-black uppercase tracking-widest border-white/20 text-white hover:bg-white/5 gap-3 w-full sm:w-auto transition-all">
+              <Button size="lg" className="h-20 px-10 text-xl font-black uppercase tracking-widest bg-white text-secondary hover:bg-stone-100 gap-3 w-full sm:w-auto transition-all hover:scale-105 active:scale-95 shadow-xl">
                 Llenar Formulario <ArrowRight size={24} />
               </Button>
             </a>

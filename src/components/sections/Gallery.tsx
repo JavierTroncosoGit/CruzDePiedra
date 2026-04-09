@@ -31,7 +31,7 @@ const services = [
 export default function Gallery() {
   return (
     <section id="servicios" className="py-24 bg-stone-100 overflow-hidden">
-      <div className="container mx-auto px-4 text-center mb-16 space-y-4">
+      <div className="max-w-[1200px] mx-auto px-4 text-center mb-16 space-y-4">
         <h2 className="text-sm font-black uppercase tracking-[0.3em] text-primary">Nuestras Soluciones</h2>
         <h3 className="text-4xl md:text-5xl font-black font-roboto uppercase tracking-tighter text-stone-900 leading-none mb-6">
           Llegamos Donde <br /> Otros No Llegan
@@ -42,7 +42,7 @@ export default function Gallery() {
         </p>
       </div>
 
-      <div className="container mx-auto px-4 max-w-5xl">
+      <div className="max-w-[1200px] mx-auto px-4">
         <Carousel 
           className="w-full"
           opts={{

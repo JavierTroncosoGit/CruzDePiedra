@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2 } from "lucide-react";
@@ -18,7 +19,7 @@ export default function Hero() {
       <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-[600px] h-[600px] bg-primary/20 rounded-full blur-3xl -z-10" />
       <div className="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-[400px] h-[400px] bg-accent/10 rounded-full blur-3xl -z-10" />
 
-      <div className="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-[1200px] mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Text Content */}
         <motion.div
           initial={{ opacity: 0, x: -50 }}
@@ -41,7 +42,7 @@ export default function Hero() {
           </h1>
 
           <p className="text-base md:text-xl text-stone-600 max-w-xl font-medium font-inter">
-            Solución integral de movimiento de tierras y logística. 
+            Solución integral de movimiento de tierras y logística.
             Maquinaria 100% operativa con operador experto, combustible y traslado para que tu proyecto avance sin imprevistos.
           </p>
 
@@ -54,14 +55,18 @@ export default function Hero() {
             ))}
           </div>
 
-          <div className="flex flex-col sm:flex-row gap-4 pt-4">
-            <Button size="lg" className="h-14 px-8 text-lg font-bold uppercase tracking-widest bg-accent hover:bg-accent/90 text-white gap-2 shadow-lg shadow-accent/20 transition-all hover:scale-105 active:scale-95 w-full sm:w-auto">
-              Cotizar Servicio Hoy
-              <ArrowRight size={20} />
-            </Button>
-            <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-bold uppercase tracking-widest border-stone-300 hover:bg-stone-50 transition-all w-full sm:w-auto">
-              Ver Catálogo
-            </Button>
+          <div className="flex flex-col sm:flex-row gap-5 pt-6">
+            <Link href="#contacto" className="w-full sm:w-auto">
+              <Button size="lg" className="h-16 md:h-20 px-10 text-xl font-black uppercase tracking-widest bg-stone-900 text-primary hover:bg-black gap-3 shadow-2xl shadow-primary/5 transition-all hover:scale-105 active:scale-95 w-full group">
+                Cotizar Hoy
+                <ArrowRight size={24} className="group-hover:translate-x-1 transition-transform" />
+              </Button>
+            </Link>
+            <Link href="#servicios" className="w-full sm:w-auto">
+              <Button size="lg" variant="outline" className="h-16 md:h-20 px-10 text-xl font-black uppercase tracking-widest border-2 border-stone-200 text-stone-900 hover:bg-white hover:border-primary hover:text-primary transition-all w-full shadow-xl hover:scale-105 active:scale-95">
+                Ver Catálogo
+              </Button>
+            </Link>
           </div>
         </motion.div>
 
